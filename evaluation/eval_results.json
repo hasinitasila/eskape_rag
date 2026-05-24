@@ -1,0 +1,67 @@
+[
+  {
+    "id": "q001",
+    "question": "Which drugs are still active against carbapenem-resistant Klebsiella pneumoniae?",
+    "ground_truth": "Colistin and tigecycline are the most commonly active agents against carbapenem-resistant Klebsiella pneumoniae. Ceftazidime-avibactam has shown activity against KPC-producing strains. Combination therapy is often required due to high MIC values.",
+    "answer": "Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat",
+    "category": "treatment",
+    "pathogen": "klebsiella pneumoniae",
+    "rouge_l": 0.0,
+    "bertscore_f1": 0.0,
+    "faithfulness": 0.0,
+    "num_sources": 5,
+    "retriever_used": "hybrid"
+  },
+  {
+    "id": "q002",
+    "question": "What is the KPC carbapenemase and how does it cause resistance?",
+    "ground_truth": "KPC (Klebsiella pneumoniae carbapenemase) is a serine beta-lactamase that hydrolyses carbapenem antibiotics. It is encoded on transferable plasmids, enabling rapid spread between strains. KPC-producing isolates typically show resistance to all beta-lactam antibiotics.",
+    "answer": "Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat",
+    "category": "gene_function",
+    "pathogen": "klebsiella pneumoniae",
+    "rouge_l": 0.0,
+    "bertscore_f1": 0.0,
+    "faithfulness": 0.0,
+    "num_sources": 5,
+    "retriever_used": "hybrid"
+  },
+  {
+    "id": "q003",
+    "question": "How does NDM-1 differ from KPC in terms of resistance mechanism?",
+    "ground_truth": "NDM-1 is a metallo-beta-lactamase that uses zinc ions to hydrolyse carbapenems, while KPC is a serine beta-lactamase. NDM-1 is not inhibited by avibactam, making ceftazidime-avibactam ineffective against NDM-producing strains. Both are plasmid-encoded.",
+    "answer": "Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat",
+    "category": "resistance_mechanism",
+    "pathogen": "klebsiella pneumoniae",
+    "rouge_l": 0.0,
+    "bertscore_f1": 0.0,
+    "faithfulness": 0.0,
+    "num_sources": 5,
+    "retriever_used": "hybrid"
+  },
+  {
+    "id": "q004",
+    "question": "What is the global prevalence of KPC-producing Klebsiella pneumoniae?",
+    "ground_truth": "KPC-producing Klebsiella pneumoniae is endemic in parts of the United States, Italy, Greece, Israel, and China. It has spread globally through healthcare-associated transmission. KPC-2 and KPC-3 are the most common variants.",
+    "answer": "Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat",
+    "category": "epidemiology",
+    "pathogen": "klebsiella pneumoniae",
+    "rouge_l": 0.0,
+    "bertscore_f1": 0.0289,
+    "faithfulness": 0.0,
+    "num_sources": 4,
+    "retriever_used": "hybrid"
+  },
+  {
+    "id": "q005",
+    "question": "What combination therapies are used for KPC-producing Klebsiella infections?",
+    "ground_truth": "Common combination regimens include colistin plus carbapenem, tigecycline plus colistin, and meropenem plus colistin. Ceftazidime-avibactam plus aztreonam is used for NDM co-producers. Combination therapy shows better outcomes than monotherapy.",
+    "answer": "Error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat",
+    "category": "treatment",
+    "pathogen": "klebsiella pneumoniae",
+    "rouge_l": 0.0513,
+    "bertscore_f1": 0.0,
+    "faithfulness": 0.0,
+    "num_sources": 5,
+    "retriever_used": "hybrid"
+  }
+]

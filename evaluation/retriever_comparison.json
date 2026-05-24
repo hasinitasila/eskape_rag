@@ -1,0 +1,224 @@
+{
+  "summary": {
+    "tfidf": {
+      "avg_precision_at_k": 0.9,
+      "avg_relevance": 0.2298
+    },
+    "bm25": {
+      "avg_precision_at_k": 0.98,
+      "avg_relevance": 0.2833
+    },
+    "dense": {
+      "avg_precision_at_k": 0.86,
+      "avg_relevance": 0.2231
+    },
+    "hybrid": {
+      "avg_precision_at_k": 0.84,
+      "avg_relevance": 0.2389
+    },
+    "questions_evaluated": 10,
+    "top_k": 5
+  },
+  "per_question": [
+    {
+      "id": "q001",
+      "question": "Which drugs are still active against carbapenem-resistant Klebsiella pneumoniae?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2769
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3538
+      },
+      "dense": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3
+      },
+      "hybrid": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3
+      }
+    },
+    {
+      "id": "q002",
+      "question": "What is the KPC carbapenemase and how does it cause resistance?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.304
+      },
+      "dense": {
+        "precision_at_k": 0.6,
+        "avg_relevance": 0.216
+      },
+      "hybrid": {
+        "precision_at_k": 0.6,
+        "avg_relevance": 0.16
+      }
+    },
+    {
+      "id": "q003",
+      "question": "How does NDM-1 differ from KPC in terms of resistance mechanism?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.1846
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2077
+      },
+      "dense": {
+        "precision_at_k": 0.6,
+        "avg_relevance": 0.1077
+      },
+      "hybrid": {
+        "precision_at_k": 0.6,
+        "avg_relevance": 0.1692
+      }
+    },
+    {
+      "id": "q004",
+      "question": "What is the global prevalence of KPC-producing Klebsiella pneumoniae?",
+      "tfidf": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.1304
+      },
+      "bm25": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.2087
+      },
+      "dense": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.1826
+      },
+      "hybrid": {
+        "precision_at_k": 0.6,
+        "avg_relevance": 0.1391
+      }
+    },
+    {
+      "id": "q005",
+      "question": "What combination therapies are used for KPC-producing Klebsiella infections?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.216
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.24
+      },
+      "dense": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.256
+      },
+      "hybrid": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.256
+      }
+    },
+    {
+      "id": "q006",
+      "question": "How do outer membrane protein mutations contribute to carbapenem resistance in Klebsiella?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3333
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3555
+      },
+      "dense": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2296
+      },
+      "hybrid": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2667
+      }
+    },
+    {
+      "id": "q007",
+      "question": "What resistance mechanisms does Pseudomonas aeruginosa use against fluoroquinolones?",
+      "tfidf": {
+        "precision_at_k": 0.2,
+        "avg_relevance": 0.0774
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.1806
+      },
+      "dense": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.1806
+      },
+      "hybrid": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.1806
+      }
+    },
+    {
+      "id": "q008",
+      "question": "Which antibiotics are used to treat multidrug-resistant Pseudomonas aeruginosa?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2815
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.363
+      },
+      "dense": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2889
+      },
+      "hybrid": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2889
+      }
+    },
+    {
+      "id": "q009",
+      "question": "What is the role of MexAB-OprM efflux pump in Pseudomonas aeruginosa resistance?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3308
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3616
+      },
+      "dense": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2615
+      },
+      "hybrid": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.3539
+      }
+    },
+    {
+      "id": "q010",
+      "question": "How does OprD loss contribute to carbapenem resistance in Pseudomonas aeruginosa?",
+      "tfidf": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2667
+      },
+      "bm25": {
+        "precision_at_k": 1.0,
+        "avg_relevance": 0.2583
+      },
+      "dense": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.2083
+      },
+      "hybrid": {
+        "precision_at_k": 0.8,
+        "avg_relevance": 0.275
+      }
+    }
+  ]
+}
